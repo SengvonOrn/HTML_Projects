@@ -1,0 +1,210 @@
+body {
+  background: gray;
+  display: flex;
+  justify-content: center;
+}
+.wraper {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.contanner {
+  display: flex;
+  justify-content: space-evenly;
+
+  background: dodgerblue;
+  border-radius: 5px;
+  align-items: center;
+  width: 700px;
+}
+
+.img img {
+  width: 100px;
+  border-radius: 5px;
+}
+#pricetag {
+  margin: 20px;
+  height: 40px;
+  width: 70px;
+  background-color: red;
+  clip-path: polygon(
+    0% 30%,
+    25% 0%,
+    100% 0%,
+    100% 0%,
+    100% 100%,
+    25% 100%,
+    0% 70%
+  );
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-indent: 15px;
+  font-size: 22px;
+  color: white;
+  font-weight: bold;
+  font-family: sans-serif;
+  transform: rotate(30deg);
+}
+#pricetag::before {
+  position: absolute;
+  content: "";
+  height: 15px;
+  width: 15px;
+  border-radius: 50px;
+  background-color: white;
+  top: 12px;
+  left: 5px;
+}
+/* =============================== */
+@property --a {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+#progress {
+  height: 72px;
+  aspect-ratio: 1/1;
+  background: conic-gradient(green var(--a), #b84040 var(--a));
+  border-radius: 50%;
+  position: relative;
+  transition: --a 2s linear;
+}
+#progress::before {
+  position: absolute;
+  content: "";
+  width: 50px;
+  background-color: white;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+#progress:hover {
+  --a: 360deg;
+}
+/* ============================ */
+@property --intitai {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.prac {
+  height: 100px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  position: relative;
+  background: conic-gradient(#bab7b7 var(--intitai), #ffffff var(--intitai));
+  transition: --intitai 1s ease-in;
+}
+.prac::before {
+  position: absolute;
+  content: "";
+  width: 70px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background: #cec5c5;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.prac:hover {
+  --intitai: 360deg;
+}
+/* ============================================ */
+
+@property --item-size {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: white;
+}
+
+.container {
+  background: #bc188e;
+
+  /* set custom property values on parent */
+  --item-size: 20%;
+
+  --item-color: #5885d3;
+  --item--pading: 20px;
+}
+.item {
+  padding: var(--item--pading);
+  background-color: var(--item-color);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.one:hover {
+  --item-color: xyz;
+  --item-size: initail;
+}
+.two:hover {
+  --item-color: xyz;
+}
+
+.three:hover {
+  --item-color: xyz;
+}
+/* ================================== */
+#flashlight {
+  height: 20px;
+  width: 50px;
+  background: red;
+  border-radius: 10%/20%;
+  position: relative;
+}
+#flashlight::before,
+#flashlight::after {
+  position: absolute;
+  content: "";
+}
+#flashlight::before {
+  height: 20px;
+  width: 0px;
+  border-right: 15px solid orange;
+  border-bottom: 8px solid transparent;
+  border-top: 8px solid transparent;
+  top: -8px;
+  left: 40px;
+}
+#flashlight::after {
+  height: 36px;
+  width: 5px;
+  background-color: red;
+  top: -8px;
+  left: 54px;
+}
+/* ============ */
+.h {
+  background-color: #b84040;
+  width: 50%;
+  aspect-ratio: 1/1;
+  position: relative;
+}
+
+.h::before {
+  position: absolute;
+  content: "";
+  width: 25%;
+  aspect-ratio: 1/1;
+  background-color: #5885d3;
+}
+.h::after {
+  position: absolute;
+  content: "";
+  width: 25%;
+  aspect-ratio: 1/1;
+  margin-left: 100px;
+  background-color: #5d6c85;
+}
+#b {
+  width: 10px;
+  height: 10px;
+  background-color: #000000;
+  border-right: 20px solid red;
+  border-top: 50px solid transparent;
+  border-bottom: 50px solid transparent;
+}

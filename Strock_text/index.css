@@ -1,0 +1,26 @@
+body {
+  display: flex;
+  justify-content: center;
+  height: 200vh;
+}
+
+#containner {
+  position: relative;
+  width: 100%;
+  text-align: right;
+}
+#text {
+  position: absolute;
+  display: inline-block;
+  text-wrap: nowrap;
+  font-size: 40px;
+  animation: flow 5s linear infinite;
+}
+@keyframes flow {
+  form {
+    transform: translate(0%);
+  }
+  to {
+    transform: translate(-700%);
+  }
+}

@@ -1,0 +1,15 @@
+body {
+  background: #f9f9f9;
+}
+.getstyle {
+  display: grid;
+  place-content: center;
+  height: 100vh;
+}
+.element {
+  width: 100px;
+  aspect-ratio: 1;
+}
+.element:hover {
+  box-shadow: 10px 10px 10px rgb(0, 0, 0, 1) inset, -10px -10px 10px white inset;
+}

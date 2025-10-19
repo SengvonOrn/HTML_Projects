@@ -1,0 +1,60 @@
+* {
+  font-family: sans-serif;
+  font-weight: 600;
+  font-size: 36px;
+  letter-spacing: 15px;
+}
+body {
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+}
+button {
+  width: 400px;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  background: #6bb0f6;
+}
+
+/* ===================== */
+#contennaer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@keyframes wave {
+  0% {
+    transform: translateY(0px);
+  }
+  25% {
+    transform: translateY(-50px);
+  }
+  75% {
+    transform: translateY(50px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+/* .cs {
+  animation: textaniam 2s linear infinite;
+  color: aquamarine;
+} */
+/* ======o */
+@keyframes textaniam {
+  0% {
+    transform: translateX(0px);
+  }
+  25% {
+    transform: translateX(-50px);
+  }
+  75% {
+    transform: translateX(50px);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
